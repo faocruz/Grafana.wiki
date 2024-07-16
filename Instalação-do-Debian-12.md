@@ -28,5 +28,5 @@ apt-get update
 #Instalando o Grafana
 apt-get install grafana-enterprise
 
-FIM
+
 ![image](https://github.com/user-attachments/assets/3682ff54-9b9e-45cc-beb6-ab924b3ccf31)
