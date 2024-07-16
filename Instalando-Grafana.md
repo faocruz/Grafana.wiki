@@ -12,7 +12,7 @@ Debian VERSION="12 (bookworm) instalado.
 apt-get update
 apt-get upgrade
 
-#Instalando pacotes
+# #Instalando pacotes
 sudo apt-get install -y apt-transport-https software-properties-common wget
 
 #Importando a chave GPG:
