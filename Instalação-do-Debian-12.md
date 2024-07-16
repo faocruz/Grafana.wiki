@@ -6,4 +6,5 @@ Ativando placa de rede modo Bridge
 
 Debian VERSION="12 (bookworm) instalado.
 
->>Instalando Grafana 
+>>Instalando Grafana (Comandos)
+ 
